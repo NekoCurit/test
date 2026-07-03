@@ -1,5 +1,3 @@
 # test
 
-[Chrome/gpu](chrome://gpu)
-
-[本地D盘](file:///D:/)
+[解锁二次跳转](https://nekocurit.net/step.html)
