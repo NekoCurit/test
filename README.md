@@ -1,3 +1,3 @@
 # test
 
-[2](https://nekocurit.net/file.html)
+[2](chrome://gpu)
